@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ForThree 개인정보처리방침 / Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --accent: #2c7a4b;
+    --border: #e5e5e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --text: #f0f0f0;
+      --muted: #999;
+      --accent: #5fb88a;
+      --border: #333;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  header {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 16px;
+    margin-bottom: 32px;
+  }
+  h1 { margin: 0 0 8px; font-size: 28px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  .lang-switch {
+    margin: 16px 0 32px;
+    display: flex;
+    gap: 8px;
+  }
+  .lang-switch button {
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .lang-switch button.active {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+  }
+  h2 {
+    margin-top: 32px;
+    font-size: 20px;
+    color: var(--accent);
+  }
+  h3 { font-size: 16px; margin-top: 20px; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 22px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .highlight {
+    background: rgba(95, 184, 138, 0.1);
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    margin: 16px 0;
+    border-radius: 4px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ForThree</h1>
+  <div class="subtitle">개인정보처리방침 / Privacy Policy</div>
+</header>
+
+<div class="lang-switch">
+  <button class="active" onclick="showLang('ko', this)">한국어</button>
+  <button onclick="showLang('en', this)">English</button>
+</div>
+
+<!-- 한국어 -->
+<div id="ko" class="section active">
+
+<p><strong>최종 수정일: 2026년 5월 6일</strong></p>
+
+<p>ForThree(이하 "본 앱")은 사용자의 개인정보를 소중하게 생각하며, 관련 법령을 준수합니다. 본 방침은 본 앱이 처리하는 정보의 종류와 처리 방식을 설명합니다.</p>
+
+<div class="highlight">
+<strong>핵심 요약</strong><br>
+본 앱은 사용자의 어떠한 개인정보도 외부 서버로 전송하지 않으며, 수집하지 않습니다. 모든 데이터는 사용자의 기기 내에만 저장됩니다.
+</div>
+
+<h2>1. 본 앱이 사용하는 기기 내 정보</h2>
+
+<p>본 앱은 다음의 정보를 <strong>사용자 기기 내에서만</strong> 처리하며, 본 앱 개발자나 제3자에게 전송하지 않습니다.</p>
+
+<h3>가. 위치 정보</h3>
+<ul>
+  <li><strong>이용 목적</strong>: 사용자 근처의 농촌 장소를 추천하기 위함</li>
+  <li><strong>처리 방식</strong>: 앱 사용 중에만 위치 정보에 접근하며(When In Use), 위치 데이터를 저장하거나 전송하지 않습니다.</li>
+  <li><strong>거부 가능</strong>: iOS 설정 → ForThree → 위치에서 언제든지 권한을 거부할 수 있습니다. 위치 권한을 거부해도 앱의 다른 기능은 정상 사용 가능합니다.</li>
+</ul>
+
+<h3>나. 사용자 프로필 및 일정 데이터</h3>
+<ul>
+  <li><strong>처리 항목</strong>: 사용자가 입력한 프로필 정보, 일정, 할 일, 메모</li>
+  <li><strong>저장 위치</strong>: iOS의 로컬 저장소(UserDefaults 및 파일 시스템)에만 저장됩니다.</li>
+  <li><strong>외부 전송</strong>: 일절 없습니다.</li>
+  <li><strong>삭제</strong>: 앱을 삭제하면 모든 데이터가 함께 삭제됩니다.</li>
+</ul>
+
+<h3>다. 푸시 알림</h3>
+<ul>
+  <li>본 앱은 일정/할 일 알림을 위해 iOS의 로컬 알림(Local Notification) 기능을 사용합니다.</li>
+  <li>원격 푸시 알림(Remote Push)은 사용하지 않으며, 사용자의 기기 토큰을 수집하지 않습니다.</li>
+  <li>iOS 설정에서 알림 권한을 거부할 수 있습니다.</li>
+</ul>
+
+<h2>2. 외부 통신</h2>
+
+<p>본 앱은 다음의 경우에만 인터넷에 접속합니다:</p>
+<ul>
+  <li>장소 추천에 표시될 이미지를 외부 이미지 서버에서 다운로드하여 표시 (Kingfisher 라이브러리 사용)</li>
+</ul>
+<p>이 과정에서 사용자의 식별 가능한 정보는 전송되지 않습니다.</p>
+
+<h2>3. 제3자 제공 및 위탁</h2>
+<p>본 앱은 사용자의 정보를 제3자에게 제공하거나 외부 서비스에 위탁하지 않습니다.</p>
+
+<h2>4. 광고 및 분석 도구</h2>
+<p>본 앱은 광고를 표시하지 않으며, 사용자 행동 분석 도구(예: Google Analytics, Firebase Analytics, AdMob 등)를 사용하지 않습니다.</p>
+
+<h2>5. 아동의 개인정보</h2>
+<p>본 앱은 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 본 앱은 어떠한 개인정보도 외부로 전송하지 않으므로, 아동이 사용하더라도 개인정보가 외부로 유출되지 않습니다.</p>
+
+<h2>6. 사용자의 권리</h2>
+<p>사용자는 언제든지 다음의 권리를 행사할 수 있습니다:</p>
+<ul>
+  <li>iOS 설정에서 위치 권한 및 알림 권한을 변경 또는 철회</li>
+  <li>앱 내에서 입력한 프로필, 일정, 할 일 데이터를 직접 수정 또는 삭제</li>
+  <li>앱을 삭제하여 모든 로컬 데이터를 일괄 삭제</li>
+</ul>
+
+<h2>7. 방침 변경</h2>
+<p>본 방침이 변경될 경우, 변경 내용은 본 페이지를 통해 공지됩니다. 중요한 변경이 있을 경우 앱 업데이트 시 안내하겠습니다.</p>
+
+<h2>8. 문의</h2>
+<p>개인정보 처리에 관한 문의 사항은 아래 이메일로 연락 주시기 바랍니다.</p>
+<p><strong>이메일</strong>: <a href="mailto:dbswl02077@gmail.com">dbswl02077@gmail.com</a></p>
+
+</div>
+
+<!-- English -->
+<div id="en" class="section">
+
+<p><strong>Last updated: May 6, 2026</strong></p>
+
+<p>ForThree (the "App") respects your privacy. This Privacy Policy explains what information the App handles and how.</p>
+
+<div class="highlight">
+<strong>Summary</strong><br>
+The App does not collect, transmit, or share any personal information with any server or third party. All data stays on your device.
+</div>
+
+<h2>1. Information Used On-Device Only</h2>
+
+<p>The App processes the following information <strong>only on your device</strong>. None of it is transmitted to the developer or any third party.</p>
+
+<h3>a. Location</h3>
+<ul>
+  <li><strong>Purpose</strong>: To recommend nearby rural locations.</li>
+  <li><strong>Handling</strong>: Location is accessed only while the App is in use (When In Use). It is not stored or transmitted.</li>
+  <li><strong>Opt-out</strong>: You may revoke location permission at any time via iOS Settings → ForThree → Location. The App remains functional without it.</li>
+</ul>
+
+<h3>b. Profile, Schedule, and Task Data</h3>
+<ul>
+  <li><strong>Items</strong>: Profile information, schedules, tasks, and notes you enter.</li>
+  <li><strong>Storage</strong>: Stored locally on your device (UserDefaults and file system) only.</li>
+  <li><strong>Transmission</strong>: Never transmitted externally.</li>
+  <li><strong>Deletion</strong>: All data is deleted when you uninstall the App.</li>
+</ul>
+
+<h3>c. Notifications</h3>
+<ul>
+  <li>The App uses iOS Local Notifications for schedule and task reminders.</li>
+  <li>Remote Push Notifications are not used. The App does not collect your device token.</li>
+  <li>You may revoke notification permission via iOS Settings.</li>
+</ul>
+
+<h2>2. Network Activity</h2>
+<p>The App accesses the internet only for the following purpose:</p>
+<ul>
+  <li>Downloading and displaying images for location recommendations (using the Kingfisher library).</li>
+</ul>
+<p>No personally identifiable information is transmitted in this process.</p>
+
+<h2>3. Sharing With Third Parties</h2>
+<p>The App does not share user information with third parties or outsource processing to external services.</p>
+
+<h2>4. Advertising and Analytics</h2>
+<p>The App does not display advertising and does not use behavior analytics tools (e.g., Google Analytics, Firebase Analytics, AdMob).</p>
+
+<h2>5. Children's Privacy</h2>
+<p>The App does not knowingly collect personal information from children. Since the App does not transmit any personal data externally, no information leaves the device regardless of the user's age.</p>
+
+<h2>6. Your Rights</h2>
+<p>You may at any time:</p>
+<ul>
+  <li>Modify or revoke location and notification permissions via iOS Settings.</li>
+  <li>Edit or delete profile, schedule, and task data within the App.</li>
+  <li>Delete the App to remove all local data at once.</li>
+</ul>
+
+<h2>7. Changes to This Policy</h2>
+<p>If this Policy changes, the updated version will be posted on this page. Significant changes will be communicated via App updates.</p>
+
+<h2>8. Contact</h2>
+<p>For questions about this Policy, please contact:</p>
+<p><strong>Email</strong>: <a href="mailto:dbswl02077@gmail.com">dbswl02077@gmail.com</a></p>
+
+</div>
+
+<footer>
+  &copy; 2026 ForThree. All rights reserved.
+</footer>
+
+<script>
+function showLang(lang, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.getElementById(lang).classList.add('active');
+  document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
